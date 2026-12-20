@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tkontt
-- 👀 TMNT / COD / Running / Swimming ...
-- 🌱 Uni Hel CS...
+- Object Record Protocol founder
+- Margetplace.com founder
 
 <!---
 tkontt/tkontt is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
